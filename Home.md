@@ -17,8 +17,8 @@ This routine may be used in two ways :
 
 with a file list2_landsat8.txt as provide below (the landsat references must exist in the earthexplorer catalog) :
 
-`         Tunisie LC81910352013160LGN00`
-`         Tunisie LC81910362013160LGN00`
+`         Tunisie LC81910352013160LGN00
+          Tunisie LC81910362013160LGN00`
 
 The usgs.txt must contain your username and password on the same line separated by a blank.
 
