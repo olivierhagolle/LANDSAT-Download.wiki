@@ -19,7 +19,11 @@ This routine may be used in two ways :
 
         Tunisie LC81910352013160LGN00
         Tunisie LC81910362013160LGN00
+***
+The usgs.txt must contain your username and password on the same line separated by a blank.
 
-The files will be downloaded to /tmp/Landsat. To see all the options 
+The files will be downloaded to /tmp/Landsat. 
+
+To see all the options : 
         download_landsat_scene.py -h
 
